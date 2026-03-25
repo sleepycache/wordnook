@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Import Word List</title>
+  <style>
+    body { font-family: monospace; background: #1a1128; color: #f0e6ff; padding: 2rem; max-width: 600px; }
+    h2 { color: #c084fc; margin-bottom: 1rem; }
+    p  { font-size: 13px; color: #9d82c0; line-height: 1.8; margin-bottom: 1rem; }
+    textarea { width: 100%; height: 200px; background: #2a1f3d; color: #f0e6ff;
+               border: 2px solid #4a3870; border-radius: 6px; padding: 0.5rem;
+               font-family: monospace; font-size: 12px; resize: vertical; }
+    button { background: #c084fc; color: #000; border: none; padding: 0.6rem 1.5rem;
+             font-size: 14px; border-radius: 6px; cursor: pointer; margin-top: 0.5rem; }
+    button:hover { opacity: 0.85; }
+    #result { margin-top: 1rem; font-size: 12px; color: #4ade80; }
+    .step { background: #2a1f3d; border: 1px solid #4a3870; border-radius: 8px;
+            padding: 1rem; margin-bottom: 1rem; }
+    .step h3 { font-size: 13px; color: #c084fc; margin-bottom: 0.5rem; }
+    code { background: #3b2d56; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h2>📖 Word List Importer</h2>
+
+  <div class="step">
+    <h3>Step 1 — Download the word list</h3>
+    <p>
+      Go to this URL and copy all the text on the page:<br>
+      <code>https://raw.githubusercontent.com/tabatkins/wordle-list/main/words</code><br><br>
+      It's a plain text file with one 5-letter word per line (~4,500 words).
+    </p>
+  </div>
+
+  <div class="step">
+    <h3>Step 2 — Paste it below</h3>
+    <textarea id="input" placeholder="Paste the word list here (one word per line)..."></textarea>
+    <button id="convert-btn">Convert & Download as valid-guesses.json</button>
+  </div>
+
+  <div id="result"></div>
+
+  <script>
+    document.getElementById('convert-btn').addEventListener('click', () => {
+      const raw = document.getElementById('input').value.trim();
+      if (!raw) {
+        document.getElementById('result').textContent = 'Paste the word list first.';
+        return;
+      }
+
+      const words = raw
+        .split(/\s+/)
+        .map(w => w.toLowerCase().trim())
+        .filter(w => /^[a-z]{5}$/.test(w));
+
+      if (words.length === 0) {
+        document.getElementById('result').textContent = 'No valid 5-letter words found. Make sure you pasted the right file.';
+        return;
+      }
+
+      const json = JSON.stringify([...new Set(words)]);
+      const blob = new Blob([json], { type: 'application/json' });
+      const url  = URL.createObjectURL(blob);
+      const a    = document.createElement('a');
+      a.href     = url;
+      a.download = 'valid-guesses.json';
+      a.click();
+      URL.revokeObjectURL(url);
+
+      document.getElementById('result').textContent =
+        `✓ Done! ${words.length} words exported. Replace data/valid-guesses.json with the downloaded file, then refresh the game.`;
+    });
+  </script>
+</body>
+</html>

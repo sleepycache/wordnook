@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordNook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading screen -->
+  <div id="loading">Loading your cozy world...</div>
+
+  <!-- Main app -->
+  <div id="app">
+
+    <header>
+      <h1>Word<span>Nook</span></h1>
+    </header>
+
+    <!-- ── WORDLE SCREEN ─────────────────────────────────────────── -->
+    <section id="screen-wordle" class="screen">
+      <div id="wordle-stats">
+        Streak: <span id="stat-streak">0</span> &nbsp;
+        Wins: <span id="stat-wins">0</span>
+      </div>
+      <div id="wordle-msg"></div>
+      <div id="wordle-grid"></div>
+      <canvas id="wordle-room-canvas" width="320" height="160"></canvas>
+      <div id="keyboard"></div>
+    </section>
+
+    <!-- ── WARDROBE SCREEN ───────────────────────────────────────── -->
+    <section id="screen-wardrobe" class="screen">
+      <div class="wardrobe-top">
+        <canvas id="avatar-canvas" width="64" height="64"></canvas>
+        <div id="wardrobe-items"></div>
+      </div>
+    </section>
+
+    <!-- ── ROOM SCREEN ───────────────────────────────────────────── -->
+    <section id="screen-room" class="screen">
+      <canvas id="room-canvas" width="320" height="240"></canvas>
+      <div class="room-controls">
+        <span>Tap tray item → tap room to place &nbsp;|&nbsp; Right-click placed item to remove</span>
+        <button id="clear-room-btn">Clear</button>
+      </div>
+      <div id="room-tray"></div>
+    </section>
+
+    <!-- ── COLLECTION SCREEN ─────────────────────────────────────── -->
+    <section id="screen-collection" class="screen">
+      <h2>Collection</h2>
+      <div id="collection-grid"></div>
+    </section>
+
+    <!-- ── TAB BAR ───────────────────────────────────────────────── -->
+    <nav>
+      <button class="tab-btn" data-tab="wordle">
+        <span class="icon">📝</span>Wordle
+      </button>
+      <button class="tab-btn" data-tab="wardrobe">
+        <span class="icon">👗</span>Wardrobe
+      </button>
+      <button class="tab-btn" data-tab="room">
+        <span class="icon">🏠</span>Room
+      </button>
+      <button class="tab-btn" data-tab="collection">
+        <span class="icon">⭐</span>Items
+      </button>
+    </nav>
+
+  </div><!-- /#app -->
+
+  <!-- ── GIFT BOX MODAL ──────────────────────────────────────────── -->
+  <div id="gift-modal" class="hidden">
+    <div class="gift-box-content">
+      <h2>You won a gift!</h2>
+      <img id="gift-box-img" src="assets/ui/gift-box-closed.png" alt="Gift Box">
+      <p class="empty-msg" style="padding:0;">Tap the box to open it</p>
+
+      <div id="gift-reveal" class="hidden">
+        <div class="gift-item-sprite" id="gift-item-sprite"></div>
+        <div id="gift-item-name"></div>
+        <div id="gift-item-desc"></div>
+        <div id="gift-item-rarity"></div>
+        <button id="gift-claim-btn">Add to Collection ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

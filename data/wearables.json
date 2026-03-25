@@ -1,0 +1,142 @@
+[
+  {
+    "id": "hat_sunhat",
+    "name": "Straw Sun Hat",
+    "category": "wearable",
+    "slot": "hat",
+    "rarity": "common",
+    "sprite": "hat_sunhat.png",
+    "description": "Wide-brimmed and perfect for sunny days.",
+    "color": "#d4b448"
+  },
+  {
+    "id": "hat_beanie",
+    "name": "Cosy Beanie",
+    "category": "wearable",
+    "slot": "hat",
+    "rarity": "common",
+    "sprite": "hat_beanie.png",
+    "description": "Snug and warm.",
+    "color": "#c04830"
+  },
+  {
+    "id": "hat_beret",
+    "name": "Floppy Beret",
+    "category": "wearable",
+    "slot": "hat",
+    "rarity": "uncommon",
+    "sprite": "hat_beret.png",
+    "description": "Very artistic.",
+    "color": "#7a6090"
+  },
+  {
+    "id": "hat_crown",
+    "name": "Tiny Crown",
+    "category": "wearable",
+    "slot": "hat",
+    "rarity": "legendary",
+    "sprite": "hat_crown.png",
+    "description": "Royalty, obviously.",
+    "color": "#f0c828"
+  },
+  {
+    "id": "top_overalls",
+    "name": "Denim Overalls",
+    "category": "wearable",
+    "slot": "top",
+    "rarity": "common",
+    "sprite": "top_overalls.png",
+    "description": "Sturdy and cute.",
+    "color": "#4870a8"
+  },
+  {
+    "id": "top_sweater",
+    "name": "Knit Sweater",
+    "category": "wearable",
+    "slot": "top",
+    "rarity": "common",
+    "sprite": "top_sweater.png",
+    "description": "Grandma made this.",
+    "color": "#c86840"
+  },
+  {
+    "id": "top_kimono",
+    "name": "Floral Kimono",
+    "category": "wearable",
+    "slot": "top",
+    "rarity": "rare",
+    "sprite": "top_kimono.png",
+    "description": "Delicate and beautiful.",
+    "color": "#c86898"
+  },
+  {
+    "id": "bottom_jeans",
+    "name": "Comfy Jeans",
+    "category": "wearable",
+    "slot": "bottom",
+    "rarity": "common",
+    "sprite": "bottom_jeans.png",
+    "description": "Classic blue denim.",
+    "color": "#3a5888"
+  },
+  {
+    "id": "bottom_skirt",
+    "name": "Frilly Skirt",
+    "category": "wearable",
+    "slot": "bottom",
+    "rarity": "uncommon",
+    "sprite": "bottom_skirt.png",
+    "description": "It swishes when you walk.",
+    "color": "#d890b8"
+  },
+  {
+    "id": "shoes_boots",
+    "name": "Rain Boots",
+    "category": "wearable",
+    "slot": "shoes",
+    "rarity": "common",
+    "sprite": "shoes_boots.png",
+    "description": "Puddle-proof.",
+    "color": "#4a2c10"
+  },
+  {
+    "id": "shoes_sneakers",
+    "name": "Pastel Sneakers",
+    "category": "wearable",
+    "slot": "shoes",
+    "rarity": "uncommon",
+    "sprite": "shoes_sneakers.png",
+    "description": "Fresh kicks.",
+    "color": "#88c0d8"
+  },
+  {
+    "id": "accessory_scarf",
+    "name": "Striped Scarf",
+    "category": "wearable",
+    "slot": "accessory",
+    "rarity": "common",
+    "sprite": "accessory_scarf.png",
+    "description": "Keeps the chill away.",
+    "color": "#d04830"
+  },
+  {
+    "id": "accessory_bag",
+    "name": "Tote Bag",
+    "category": "wearable",
+    "slot": "accessory",
+    "rarity": "uncommon",
+    "sprite": "accessory_bag.png",
+    "description": "Carry all your things.",
+    "color": "#b8904a"
+  },
+  {
+    "id": "accessory_wings",
+    "name": "Fairy Wings",
+    "category": "wearable",
+    "slot": "accessory",
+    "rarity": "rare",
+    "sprite": "accessory_wings.png",
+    "description": "Magic may or may not be real.",
+    "color": "#70c8b0"
+  }
+]

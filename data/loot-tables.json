@@ -1,0 +1,14 @@
+{
+  "giftBox": {
+    "categoryWeights": {
+      "wearable": 50,
+      "furniture": 50
+    },
+    "rarityWeights": {
+      "common":    60,
+      "uncommon":  28,
+      "rare":      10,
+      "legendary":  2
+    }
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "chair_wooden",
+    "name": "Wooden Chair",
+    "category": "furniture",
+    "rarity": "common",
+    "sprite": "chair_wooden.png",
+    "width": 32,
+    "height": 40,
+    "description": "Simple and sturdy."
+  },
+  {
+    "id": "chair_armchair",
+    "name": "Cosy Armchair",
+    "category": "furniture",
+    "rarity": "uncommon",
+    "sprite": "chair_armchair.png",
+    "width": 48,
+    "height": 48,
+    "description": "Perfect for reading."
+  },
+  {
+    "id": "table_round",
+    "name": "Round Table",
+    "category": "furniture",
+    "rarity": "common",
+    "sprite": "table_round.png",
+    "width": 48,
+    "height": 32,
+    "description": "Fits any room."
+  },
+  {
+    "id": "lamp_floor",
+    "name": "Floor Lamp",
+    "category": "furniture",
+    "rarity": "common",
+    "sprite": "lamp_floor.png",
+    "width": 16,
+    "height": 56,
+    "description": "Warm ambient light."
+  },
+  {
+    "id": "lamp_string",
+    "name": "String Lights",
+    "category": "furniture",
+    "rarity": "uncommon",
+    "sprite": "lamp_string.png",
+    "width": 64,
+    "height": 16,
+    "description": "Twinkly and magical."
+  },
+  {
+    "id": "plant_fern",
+    "name": "Potted Fern",
+    "category": "furniture",
+    "rarity": "common",
+    "sprite": "plant_fern.png",
+    "width": 32,
+    "height": 40,
+    "description": "Lush and green."
+  },
+  {
+    "id": "plant_cactus",
+    "name": "Tiny Cactus",
+    "category": "furniture",
+    "rarity": "uncommon",
+    "sprite": "plant_cactus.png",
+    "width": 16,
+    "height": 32,
+    "description": "Low maintenance bestie."
+  },
+  {
+    "id": "bookshelf_tall",
+    "name": "Tall Bookshelf",
+    "category": "furniture",
+    "rarity": "rare",
+    "sprite": "bookshelf_tall.png",
+    "width": 48,
+    "height": 72,
+    "description": "Full of mystery novels."
+  },
+  {
+    "id": "rug_round",
+    "name": "Round Rug",
+    "category": "furniture",
+    "rarity": "common",
+    "sprite": "rug_round.png",
+    "width": 64,
+    "height": 40,
+    "description": "Soft underfoot."
+  },
+  {
+    "id": "cat_bed",
+    "name": "Cat Bed",
+    "category": "furniture",
+    "rarity": "rare",
+    "sprite": "cat_bed.png",
+    "width": 48,
+    "height": 32,
+    "description": "For your invisible cat."
+  },
+  {
+    "id": "piano_upright",
+    "name": "Upright Piano",
+    "category": "furniture",
+    "rarity": "legendary",
+    "sprite": "piano_upright.png",
+    "width": 64,
+    "height": 80,
+    "description": "For the budding musician."
+  }
+]
